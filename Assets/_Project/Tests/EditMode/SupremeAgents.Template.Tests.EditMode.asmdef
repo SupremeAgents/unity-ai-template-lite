@@ -1,0 +1,28 @@
+{
+  "name": "SupremeAgents.Template.Tests.EditMode",
+  "rootNamespace": "SupremeAgents.Template.Tests.EditMode",
+  "references": [
+    "SupremeAgents.Template.Runtime",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner",
+    "GUID:776c6d7ba6c54edbb3ec1187d85c5d24",
+    "GUID:7139e11082ef4a6fb9ac4464967e2c48"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

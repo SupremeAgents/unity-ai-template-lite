@@ -1,0 +1,18 @@
+{
+    "name": "SupremeAgents.Template.Editor",
+    "rootNamespace": "SupremeAgents.Template.Editor",
+    "references": [
+        "SupremeAgents.Template.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

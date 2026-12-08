@@ -1,0 +1,16 @@
+{
+    "name": "Template.Rules",
+    "rootNamespace": "",
+    "references": [
+        "GUID:7139e11082ef4a6fb9ac4464967e2c48"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

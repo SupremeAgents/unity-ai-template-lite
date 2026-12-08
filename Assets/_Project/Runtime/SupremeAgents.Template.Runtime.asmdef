@@ -1,0 +1,20 @@
+{
+    "name": "SupremeAgents.Template.Runtime",
+    "rootNamespace": "SupremeAgents.Template",
+    "references": [
+        "GUID:776c6d7ba6c54edbb3ec1187d85c5d24",
+        "GUID:7139e11082ef4a6fb9ac4464967e2c48",
+        "GUID:75469ad4d38634e559750d17036d5f7c",
+        "GUID:2bafac87e7f4b9b418d9448d219b01ab",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
